@@ -10,14 +10,14 @@ export default function TrendChart({ data, domain = [0, 20] }) {
     return (
         <ResponsiveContainer width="100%" height={260}>
             <LineChart data={data} margin={{ left: 10, right: 20, top: 10, bottom: 10 }}>
-                <CartesianGrid strokeDasharray="3 3" stroke="rgba(255,255,255,0.08)" />
-                <XAxis dataKey="fecha" stroke="#94a3b8" tick={{ fontSize: 12 }} />
-                <YAxis domain={domain} stroke="#94a3b8" />
+                <CartesianGrid strokeDasharray="3 3" stroke="rgba(148,163,184,0.12)" />
+                <XAxis dataKey="fecha" stroke="#7c8aa5" tick={{ fontSize: 12 }} />
+                <YAxis domain={domain} stroke="#7c8aa5" />
                 <Tooltip
-                    contentStyle={{ background: "#1e293b", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "0.5rem" }}
-                    labelStyle={{ color: "#f8fafc" }}
+                    contentStyle={{ background: "#0d1424", border: "1px solid rgba(34,211,238,0.25)", borderRadius: "0.6rem" }}
+                    labelStyle={{ color: "#e8eefb" }}
                 />
-                <Line type="monotone" dataKey="puntaje" name="Puntaje" stroke="#c084fc" strokeWidth={2} dot={{ r: 4 }} />
+                <Line type="monotone" dataKey="puntaje" name="Puntaje" stroke="#a855f7" strokeWidth={2.5} dot={{ r: 4, fill: "#22d3ee", strokeWidth: 0 }} />
             </LineChart>
         </ResponsiveContainer>
     );
