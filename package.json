@@ -8,7 +8,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "seed": "node prisma/seed.js"
+    "seed": "node prisma/seed.js",
+    "seed:demo": "node prisma/seed-demo.js"
   },
   "prisma": {
     "seed": "node prisma/seed.js"
