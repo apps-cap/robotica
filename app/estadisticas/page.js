@@ -121,7 +121,7 @@ export default async function EstadisticasPage({ searchParams }) {
             <div className="glass-card" style={{ marginBottom: "1.5rem" }}>
                 <h2 style={{ fontSize: "1.1rem" }}>Fortalezas del grupo por habilidad</h2>
                 <p className="subtitle" style={{ marginTop: 0 }}>Promedio grupal (0-4) por cada habilidad evaluada.</p>
-                <StatBarChart data={groupSkillData} domain={[0, 4]} barColor="#c084fc" emptyMessage="Aún no hay evaluaciones registradas en este grado." />
+                <StatBarChart data={groupSkillData} domain={[0, 4]} barColor="#a855f7" emptyMessage="Aún no hay evaluaciones registradas en este grado." />
             </div>
 
             <div className="glass-card" style={{ marginBottom: "1.5rem" }}>

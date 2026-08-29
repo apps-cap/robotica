@@ -14,8 +14,10 @@ export default async function RootLayout({ children }) {
     return (
         <html lang="es">
             <body>
-                <Nav user={session?.user} />
-                <main>{children}</main>
+                <div className="app-shell">
+                    <Nav user={session?.user} />
+                    <main className="app-main">{children}</main>
+                </div>
             </body>
         </html>
     )
